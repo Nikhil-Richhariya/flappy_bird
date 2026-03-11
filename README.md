@@ -26,11 +26,11 @@ Disabled Android's native battery optimization for the Termux app to prevent the
 
 Server Initialization: Spun up a local web server inside a tmux session to ensure it persists after closing the SSH connection:
 
-http-server -p 8080
+```http-server -p 8080```
 
 Public Exposure: Opened a split tmux pane and launched a Cloudflare Quick Tunnel to route public traffic to the local Android port:
 
-cloudflared tunnel --url http://localhost:8080
+```cloudflared tunnel --url http://localhost:8080```
 
 ⚠️ The Catches & Limitations
 Hosting a public web server on a smartphone comes with a few unique hardware and network bottlenecks:
