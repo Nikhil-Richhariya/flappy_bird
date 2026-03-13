@@ -1,4 +1,4 @@
-# Flappy Bird - Self Hosted Game
+# Self Hosted Game - Flappy Bird
 
 A lightweight, zero-dependency HTML5 canvas game hosted entirely on an old Moto G5 Plus Android phone.
 
